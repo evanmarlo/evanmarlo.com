@@ -176,6 +176,26 @@ h1, h2, h3 {
   color: var(--orange);
 }
 
+/* "Digital creation" pill: for builds that only exist as digital models */
+.stats .digital {
+  background: none;
+  border: 1px solid var(--orange);
+  color: var(--orange);
+}
+
+.digital-pill {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  padding: 0.15rem 0.65rem;
+  border: 1px solid var(--orange);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.75);
+  color: var(--orange);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -344,6 +364,26 @@ section[id] {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+/* Hovering a card fades to a second photo of the project */
+.card-media {
+  position: relative;
+}
+
+.card-media .card-alt {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+@media (hover: hover) {
+  .card:hover .card-alt,
+  .card:focus-visible .card-alt {
+    opacity: 1;
+  }
 }
 
 .card-body {
