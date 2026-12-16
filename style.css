@@ -83,6 +83,13 @@ h1, h2, h3 {
   color: var(--orange);
 }
 
+.site-header nav .nav-icon {
+  display: inline-flex;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+}
+
 /* ---------- Hero ---------- */
 .hero {
   background: linear-gradient(180deg, var(--navy), var(--deep));
@@ -128,9 +135,33 @@ h1, h2, h3 {
   align-items: start;
 }
 
-.project-detail .placeholder,
-.project-detail img {
+.project-detail > div > :first-child {
+  margin-top: 0;
+}
+
+/* Main photo and gallery thumbnails are links that open the lightbox (lightbox.js) */
+.zoom {
+  display: block;
+  overflow: hidden;
   border-radius: 8px;
+  border: 1px solid var(--navy);
+  transition: border-color 0.2s;
+}
+
+.zoom:hover,
+.zoom:focus-visible {
+  border-color: var(--orange);
+}
+
+.zoom img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.zoom:hover img {
+  transform: scale(1.03);
 }
 
 .stats {
@@ -159,9 +190,18 @@ h1, h2, h3 {
   margin-top: 2rem;
 }
 
-.gallery .placeholder,
-.gallery img {
+.gallery .zoom {
   border-radius: 6px;
+}
+
+/* Project title + tag sit just above the photo/text row */
+.project .tag {
+  margin-bottom: 1.5rem;
+}
+
+/* Keep anchored sections clear of the sticky header */
+section[id] {
+  scroll-margin-top: 4.5rem;
 }
 
 /* ---------- Sections ---------- */
@@ -293,6 +333,9 @@ h1, h2, h3 {
 }
 
 .card {
+  display: block;
+  color: var(--text);
+  text-decoration: none;
   background: var(--deep);
   border: 1px solid var(--navy);
   border-radius: 8px;
@@ -324,6 +367,78 @@ h1, h2, h3 {
   color: var(--orange);
 }
 
+/* ---------- Lightbox ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.92);
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox figure {
+  margin: 0;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: calc(100% - 2.5rem);
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.lightbox figcaption {
+  margin-top: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.lb-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 3rem;
+  line-height: 1;
+  padding: 0.25rem 0.75rem;
+  cursor: pointer;
+}
+
+.lb-btn:hover,
+.lb-btn:focus-visible {
+  color: var(--orange);
+}
+
+.lb-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+}
+
+.lightbox.single .lb-prev,
+.lightbox.single .lb-next {
+  visibility: hidden;
+}
+
+body.lb-open {
+  overflow: hidden;
+}
+
 /* ---------- Contact ---------- */
 .contact-list {
   list-style: none;
@@ -352,8 +467,26 @@ h1, h2, h3 {
     grid-template-columns: 1fr;
   }
 
+  .lb-prev,
+  .lb-next {
+    font-size: 2.25rem;
+    padding: 0.25rem;
+  }
+
   .site-header nav a {
     margin-left: 0;
     margin-right: 1rem;
   }
+}
+
+/* BDP placeholder page: fill the screen below the header */
+.coming-soon {
+  min-height: calc(100vh - 4rem);
+  display: flex;
+  align-items: center;
+}
+
+/* The main project photo shows uncropped (gallery thumbnails stay 4:3) */
+.project-detail .zoom img {
+  aspect-ratio: auto;
 }

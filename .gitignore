@@ -1,9 +1,15 @@
-# Source portfolio PDF (kept local only)
-EvanPortfolio-compressed.pdf
-
-# Full-size original photos (web-sized copies live in images/)
-/IMG_*.JPG
-/IMG_*.jpg
+# Raw originals and the source portfolio PDF stay local only.
+# Drop new photos in the repo root, then make web-sized, metadata-free copies in images/.
+/*.jpg
+/*.JPG
+/*.jpeg
+/*.JPEG
+/*.png
+/*.PNG
+/*.webp
+/*.heic
+/*.HEIC
+/*.pdf
 
 # OS files
 .DS_Store
