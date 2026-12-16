@@ -507,3 +507,9 @@ body.lb-open {
 .project-detail .zoom img {
   aspect-ratio: auto;
 }
+
+/* Date on its own line under a project's tag */
+.tag .date {
+  display: block;
+  color: var(--muted);
+}
