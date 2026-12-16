@@ -83,13 +83,6 @@ h1, h2, h3 {
   color: var(--orange);
 }
 
-.site-header nav .nav-icon {
-  display: inline-flex;
-  vertical-align: middle;
-  position: relative;
-  top: -1px;
-}
-
 /* ---------- Hero ---------- */
 .hero {
   background: linear-gradient(180deg, var(--navy), var(--deep));
@@ -446,7 +439,31 @@ body.lb-open {
 }
 
 .contact-list li {
-  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: var(--orange);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Text for screen readers only (the icons stand in for it visually) */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 /* ---------- Mobile ---------- */
