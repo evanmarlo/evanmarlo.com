@@ -1,0 +1,11 @@
+# Source portfolio PDF (kept local only)
+EvanPortfolio-compressed.pdf
+
+# Full-size original photos (web-sized copies live in images/)
+/IMG_*.JPG
+/IMG_*.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

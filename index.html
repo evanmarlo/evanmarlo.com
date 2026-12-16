@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evan Marlo Anderson | LEGO Portfolio</title>
+  <meta name="description" content="LEGO portfolio of Evan Marlo Anderson, a builder from Logan, Utah.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Evan Marlo Anderson</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="bdp/">BDP</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container">
+        <p>Welcome to my LEGO portfolio!</p>
+        <a href="#projects" class="button">See my builds</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about">
+        <img src="images/headshot.jpg" alt="Evan Anderson" class="about-photo about-photo-left">
+        <img src="images/minifig.jpg" alt="Evan's minifigure on a brick-built name plate" class="about-photo about-photo-right">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            My name is Evan Anderson, and I am a builder from Logan, Utah, USA. I have worked on a growing
+            number of LEGO projects, both for fun and for various competitions. This website is currently a work in progress.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive bricks sitting on the studs of the Projects section (see bricks.js) -->
+    <div id="brick-zone" class="brick-zone" aria-hidden="true"></div>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2>Projects</h2>
+
+        <div class="grid">
+          <!--
+            To add a photo, replace the placeholder div with:
+            <img src="images/your-image.jpg" alt="Short description">
+          -->
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Kitty Corner Cafe</h3>
+              <p class="tag">Bricklink Designer Program 2028, Wave 1</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Old Main Tower</h3>
+              <p class="tag">USU Brick by Brick 2026</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Escape Pod</h3>
+              <p class="tag">Bricklink Designer Program 2028, Wave 1</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Entomology Box / Maple Moth</h3>
+              <p class="tag">NHMU Bug World Contest</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Gyarados Emerges</h3>
+              <p class="tag">LEGO Ideas Pokémon TCG Challenge</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Maverik Stadium</h3>
+              <p class="tag">USU Brick by Brick 2025</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Old Main</h3>
+              <p class="tag">USU Brick by Brick 2024</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Image</div>
+            <div class="card-body">
+              <h3>Gingerbread House</h3>
+              <p class="tag">ULUG Holiday Party</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Lorem ipsum dolor sit amet. Feel free to reach out about builds, commissions or collaborations.</p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:evanmand@protonmail.com">evanmand@protonmail.com</a></li>
+          <li>Phone: <a href="tel:+12087050314">208-705-0314</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="bricks.js"></script>
+</body>
+</html>
