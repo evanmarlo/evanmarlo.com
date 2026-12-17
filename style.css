@@ -183,19 +183,6 @@ h1, h2, h3 {
   color: var(--orange);
 }
 
-.digital-pill {
-  position: absolute;
-  top: 0.6rem;
-  left: 0.6rem;
-  padding: 0.15rem 0.65rem;
-  border: 1px solid var(--orange);
-  border-radius: 999px;
-  background: rgba(0, 0, 0, 0.75);
-  color: var(--orange);
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -377,6 +364,11 @@ section[id] {
   height: 100%;
   opacity: 0;
   transition: opacity 0.35s ease;
+}
+
+/* Per-card crop tweaks: show more of the top of these preview photos */
+.card[href="#entomology-box"] .card-media img:first-child {
+  object-position: 50% 0;
 }
 
 @media (hover: hover) {
